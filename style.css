@@ -45,3 +45,9 @@ a.row{color:inherit;text-decoration:none}.mh{display:flex;flex-wrap:wrap;justify
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 @media(max-width:520px){.f2{grid-template-columns:minmax(0,1fr);gap:12px}}
+.tot4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px;margin-top:18px}.tot4>div>span{display:block;font-weight:600;color:#dfe4da}.tot4>div>b{display:block;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.2;overflow-wrap:anywhere}.tot4 small{color:#c3ccbb;font-size:13px}.tot4 p{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.tot4 p.f{border-top:1px solid #fff5;font-weight:700;margin-top:3px;padding-top:8px}.tot4 .pf>b{color:var(--gold)}
+.al button{display:flex;justify-content:space-between;gap:12px;background:#fbf3e2;color:#4b3a14;padding:12px 14px;border:0;font-weight:600;text-align:left;font-size:inherit}.al button span+span{text-decoration:underline}
+.fil{flex-wrap:wrap}#tab{grid-template-columns:repeat(4,1fr)}
+@media(max-width:800px){.fil{flex-wrap:wrap}.fil select{flex:1 1 40%}#fbiz{flex-basis:100%}.tot4{gap:20px 18px}}
+@media(max-width:620px){.tot4{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(max-width:800px){.fil #fmon{flex:1 1 34%}.fil #fyr{flex:1 1 54%}}
